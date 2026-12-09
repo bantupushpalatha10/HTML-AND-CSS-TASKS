@@ -1,0 +1,110 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.cantainer{
+    padding: 10px;
+}
+.hedding1{
+   
+   display: flex;
+   justify-content: space-between;
+   color: aliceblue;
+   background-color: #462C7D;
+   height: 40px;
+   align-items: center;
+   width: 1530px;
+}
+.hedding2{
+    display: flex;
+   justify-content: center;
+   margin-top: 10px;
+   font-size: 30px;
+   letter-spacing: 10px;
+}
+.position{
+    position: sticky;
+    top:0px;
+    background-color:white;
+    box-shadow: 0px 5px 10px rgb(144, 143, 143);
+    width: 1530px;
+}
+.navbar{
+    padding: 20px;
+    text-decoration: none;
+    font-size: 20px;
+}
+nav{
+    text-align: center;
+    margin-top: 20px;
+}
+.header{
+    text-align: center;
+    margin-top: 60px;
+    font-size: 40px;
+}
+.image1{
+    background-image: url(main22.jpg);
+     height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.image1:hover{
+    background-image: url(main1.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image2{
+    transition: all 1s ;
+}
+.image2:hover{
+ 
+}
+.image4{
+    background-image: url(trafils.jpg2.jpg);
+     height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image4:hover{
+    background-image: url(kit.jpg);
+     height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image5{
+    background-image: url(fist.jpg);
+     height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image5:hover{
+    background-image: url(trafils.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image6{
+    background-image: url(key\ lime\ trafil.png);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image6:hover{
+    background-image: url(nimmu.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}

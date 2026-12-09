@@ -1,0 +1,701 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.cantainer{
+    padding: 10px;
+}
+.hedding1{
+   
+   display: flex;
+   justify-content: space-between;
+   color: aliceblue;
+   background-color: #462C7D;
+   height: 40px;
+   align-items: center;
+   width: 1530px;
+}
+.hedding2{
+    display: flex;
+   justify-content: center;
+   margin-top: 10px;
+   font-size: 30px;
+   letter-spacing: 10px;
+}
+.position{
+    position: sticky;
+    top:0px;
+    background-color:white;
+    box-shadow: 5px 5px 5px rgb(240, 239, 239);
+    width: 1530px;
+}
+.image1{
+    background-image: url(main22.jpg);
+     height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.image1:hover{
+    background-image: url(main1.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image2{
+    transition: all 1s ;
+}
+.image2:hover{
+ 
+}
+.image4{
+    background-image: url(trafils.jpg2.jpg);
+     height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image4:hover{
+    background-image: url(kit.jpg);
+     height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image5{
+    background-image: url(fist.jpg);
+     height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image5:hover{
+    background-image: url(trafils.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image6{
+    background-image: url(key\ lime\ trafil.png);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image6:hover{
+    background-image: url(nimmu.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image7{
+    background-image: url(Koval\ Bourbon\ Bonbons.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.image7:hover{
+    background-image: url(koval2.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.image8{
+    background-image: url(Vosges.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image8:hover{
+    background-image: url(Vosges.jpg\ 1.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image9{
+    background-image: url(trafi14.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image9:hover{
+    background-image: url(TRA14.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image10{
+    background-image: url(Vosges\ Chocolat.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image10:hover{
+    background-image: url(VAER.jpg);
+    height: 340px;
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.navbar{
+    padding: 20px;
+    text-decoration: none;
+    font-size: 20px;
+}
+nav{
+    text-align: center;
+    margin-top: 20px;
+}
+.img1{
+     background-image: url(mainwallpaper.png);
+     height: 90vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100vw;
+}
+.firstname1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size:50px;
+    display: flex;
+    justify-content: right;
+    color: white;
+    margin-right:100px ;
+    padding: 30px;
+
+}
+.firstname2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size:50px;
+    display: flex;
+    justify-content: right;
+    margin-right:100px ;
+    color: white;
+}
+.img2{
+   
+    width: 340px;
+}
+.container2{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+.editing{
+font-size: 22px;
+color: #0f0624;
+text-align: center;
+margin-top: 25px;
+
+}
+.editing1 {
+text-decoration: none;
+width: 250px;
+font-size: 20px;
+padding: 10px;
+border: 2px solid #6947c1;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-left: 40px;
+margin-top: 10px;
+background-color: #6947c1;
+
+}
+.editing1:hover{
+    background-color: #E8F5E9;
+    color:#6947c1;
+}
+
+.editingg6{
+text-decoration: none;
+width: 250px;
+font-size: 20px;
+padding: 15px 30px 15px 30px;
+border: 2px solid #6947c1;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-left: 40px;
+margin-top: 10px;
+}
+.editingg6:hover{
+    background-color: #6947c1;
+    color: white;
+}
+.hi11{
+    color: black;
+    text-decoration: none;
+}
+.hi11:hover{
+   color: white;
+
+}
+.hi{
+    text-decoration: none;
+    color: white;
+}
+.hi:hover{
+    
+    color: #6947c1;
+}
+
+.center1{
+    text-align: center;
+}
+.botton1{
+  
+    color: aliceblue;
+    height: 60px;
+    width: 200px;
+    
+}
+.buttoncenter{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.boxs4{
+    display: flex;
+   width: 100vw;
+    margin-top: 40px;
+}
+.hedding3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+     color: #50338e;
+}
+.box1{
+    height: 89vh; 
+    background-size: cover; 
+    width: 50vw;
+    }
+.box2{
+    background-color: #EEEEEE;
+    border:2px solid #EEEEEE; 
+    height: 82vh;
+    width: 50vw;
+    font-family:Smythe;
+    text-align: center;
+    font-size: 29px;
+
+}
+.hi2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, ;
+    font-size: 43px;
+    text-align: center;
+    margin-top: 170px;
+    color: #3f1a95;
+}
+.hi3{
+   font-size: 22px;
+   margin-top: 12px;
+   color: #36255c;
+   font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, ;
+
+}
+.shop222{
+    margin-top: 30px;
+    text-align: center;
+    margin-top: 80px;
+}
+.shop1{
+  text-decoration: none;
+  background-color: #462C7D;
+  /* font-size: 25px; */
+  padding:10px 60px 10px 60px;
+  color: aliceblue;
+  border: 2px solid blue;
+
+  
+}
+.shop1:hover{
+    background-color: white;
+    color: #0f0624;
+}
+.box3{
+   
+    border:2px solid #EEEEEE;
+    background-color: #EEEEEE; 
+    height: 82vh;
+}
+.box4{
+    background-color: #2222;
+    border:2px solid beige; 
+    height: 89vh;
+}
+.boxs2{
+    display: flex;
+}
+.hi4{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 150px;
+    color: #3f1a95;
+}
+.hi5{
+    font-size: 25px;
+    text-align: center;
+    margin-top: 20px;
+     color: #36255c;
+}
+.shop11{
+    text-align: center;
+    font-size: 20px;
+    border: 2px solid blue;
+    background-color: #462C7D;
+    text-decoration: none;
+    padding: 15px 55px;
+    color: beige;
+    
+}
+.shop22{
+    text-align: center;
+    margin-top: 40px;
+}
+.box4{
+   height: 60vh; 
+     background-size: cover; 
+     width: 49vw;
+}
+.img3{
+    background-color: #462C7D;
+    width: 300px;
+    margin-top: 60px;
+}
+
+.container3{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.hedding4{
+    display: flex;
+    gap: 60px; 
+}
+.container5{
+    display: flex;
+}
+.box6{
+   display: flex;
+}
+.scrool{
+    display: flex;
+    gap: 70px;
+    margin-top: 120px;
+}
+.main1{
+    background-color: #E8F5E9;
+    margin-top: 40px;
+}
+.mainname{
+    font-size: 30px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.font1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+}
+.font2{
+    font-family:'Brush Script MT';
+    font-size: 50px;
+}
+.font3{
+    font-family: 'Impact';
+    font-size: 50px;
+}
+.font4{
+    font-family:'Copperplate Gothic Light';
+    font-size: 50px;
+}
+.font5{
+    font-family: 'Garamond';
+    font-size: 50px;
+}
+.font6{
+    font-family: 'Lucida Handwriting';
+    font-size: 50px;
+}
+.font7{
+  font-family: 'MingLiU_HKSCS-ExtB';
+    font-size: 50px;
+}.font9{
+    font-family: 'MV Boli';
+    font-size: 50px;
+}
+.blog{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 100px;
+}
+.boxes5{
+    text-align: left;
+}
+.boxs7{
+    /* margin-top: 30px; */
+}
+.onebox{
+    display: flex;
+    align-items: center; 
+    background-color:#ccc9d0 ;
+    margin-top: 50px; 
+}
+.bos{
+    text-align: center;
+    font-size: 40px;
+    color:#2b0090;
+}
+.bos2{
+    text-align: center;
+    font-size: 25px;
+    margin-top: 20px;
+}
+.maincontainer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 120px;
+    
+}
+.maincon2{
+    width: 880px;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+}
+.mainn6{
+    margin-right: 90px;
+}
+.mainn{
+    font-size: 15px;
+    line-height: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 40px;
+}
+.mainn:hover{
+  text-decoration:underline;
+  text-decoration-color: #0f0624;
+}
+.mainn2{
+    font-size: 15px;
+    line-height: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+.mainn3{
+    font-size: 15px;
+    line-height: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.mainn4{
+    font-size: 15px;
+    line-height: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.mainn5{
+    font-size: 15px;
+    line-height: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.keepin{
+    font-size: 15px;
+    line-height: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.stay{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+
+}
+
+
+.mainmail{
+    height: 40px;
+   
+}
+.email{
+    display: flex;
+    width: 80px;
+    
+}
+.sub{
+    font-size: 20px;
+    background-color: #6947c1;
+    height: 20px;
+    width: 200px;
+    padding: 25px;
+    color: #E8F5E9;
+   
+}
+.last{
+    font-size: 15px;
+    margin-left: 40px;
+}
+.insta{
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.lastone{
+    gap: 40px;
+}
+.header{
+    text-align: center;
+    margin-top: 70px;
+    font-size: 38px;
+}
+.first2:hover .image34{ 
+display: block;
+}
+.image34{
+    display: none;
+}
+.first2:hover .image33{ 
+display: none;
+}
+.class1{
+    display: flex;
+}
+.number{
+    text-align: center;
+
+}
+.class1{
+    display: flex;
+   justify-content: space-around;
+   margin-top: 50px;
+   gap: 20px;
+}
+.onebox1{
+    display: flex;
+    align-items: center; 
+    background-color:#ccc9d0 ;
+    margin-top: 50px; 
+}
+.bos1{
+    text-align: center;
+    font-size: 40px;
+    color: #3f1a95;
+}
+.bos22{
+    text-align: center;
+    font-size: 25px;
+     color: #1f1733;
+}
+.hedding33{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 120px;
+}
+
+.thechooletex{
+   text-align: center;
+   margin-top: 60px; 
+   color: #5511f4; 
+   font-size: 25px;
+
+   font-family: 'Goudy Old Style';
+}
+.thechooletex1{
+   text-align: center; 
+   color: #36255c; 
+   margin-top: 20px;
+   font-size: 10px;
+   font-family: 'Constantia' ;
+   letter-spacing: 2px;
+
+}
+.id1{
+    display: flex;
+    margin-top: 90px;
+    height: 400px;
+    width: 500px;
+    gap: 120px;
+    margin-left: 190px;
+
+}
+.id2{
+    font-size: 30px;
+    margin-top: 140px;
+     width: 600px;
+     color: #2b0090;
+}
+.id3{
+    font-size: 20px;
+    margin-top: 40px;
+    color: #36255c;
+   
+  
+  
+}
+.class22{
+    display: flex;
+    margin-top: 180px;
+    height: 400px;
+    width: 500px;
+    justify-content: space-around;
+    gap: 120px;
+    margin-left: 250px;
+    
+}
+.color{
+    height: 467px;
+    width: 340px;
+    
+   
+}
+.idd1{
+    display: flex;
+    margin-top: 80px;
+    height: 400px;
+    width: 500px;
+    gap: 120px;
+  
+    margin-top: 200px;
+    margin-left: 240px;
+  
+}
+.class11{
+   display: flex;
+   /* justify-content: space-between; */
+   margin-top: 180px;
+   gap: 20px;
+   
+}
+.shopp222{
+    margin-top: 30px;
+    text-align: center;
+    font-size: 20px;
+   
+}
+.videos{
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    width: 1550px;
+    margin-right: 120px;
+}
+.videp{
+     margin-top: 90px;
+}

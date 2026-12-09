@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  
+    
+}
+.main1{
+    height: 100vh;
+    width: 67vw;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(3,1fr);
+    gap: 10px;
+    background:linear-gradient(#4BB8FA,#6984A9,#6984A9,#6984A9);
+    padding: 20px;
+    
+}
+.main2{
+     display: flex;
+     gap: 10px;
+}
+.main3{
+    display: flex;
+    flex-direction: column;
+    display: grid;
+    grid-template-rows: 250px 300px 100px;
+    gap: 20px;
+}
+.s1{
+    grid-column: 1/4;
+    background:linear-gradient(#4BB8FA,#4647AE);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1230px;
+    border-radius: 20px;
+    height: 70px;
+   
+}
+.search{
+    height: 40px;
+    width: 500px;
+    border-radius: 20px; 
+    background-color: #0C2C55;  
+}
+input{
+    background-color: #0C2C55;
+    height: 30px;
+    border-radius: 10px;
+    color: white;
+}
+.imagees{
+    border-radius: 40px;
+    height: 50px;
+    width: 50px;
+}
+.s2{
+    background-color: #0C2C55;
+    width: 300px;
+    height: 700px;
+     border-radius: 20px; 
+    padding: 20px; 
+    margin-bottom: 20px;
+}
+.list li{
+    background-color: #355872;
+    margin-top:15px ;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     border-radius: 20px;
+     color: white;   
+
+}
+.s3{
+    background-color: #6367FF;
+    width: 550px;
+    /* height: 250px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     border-radius: 20px;   
+     color: white;
+}
+.box1{
+    display: grid;
+    gap: 20px;
+}
+.s4{
+    background-color:#0C2C55;
+    height: 100px;
+    width: 350px;
+     border-radius: 20px;  
+      padding: 20px; 
+      color: white;
+      
+
+
+} 
+.s5{
+    background-color: #0C2C55;
+    height: 120px;
+    width: 350px;
+     border-radius: 20px; 
+      padding: 20px; 
+       color: white; 
+       list-style-position: inside;
+
+}
+.s6{
+    background-color: #0C2C55;
+    /* height: 250px; */
+    width: 370px;
+    align-items: center;
+    display: flex;
+     border-radius: 20px;  
+     justify-content: center;
+     color: white;
+    
+}
+.s7{
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   gap: 20px;
+   background-color:#0C2C55 ;
+   width: 500px;
+   justify-items:center ;
+   align-items: center;
+    border-radius: 20px;  
+    
+}
+.image{
+    border-radius: 20px;
+}
+.p1{
+    display: flex;
+     border-radius: 20px;  
+  
+}
+.s9{
+    background-color: #0C2C55;
+    color: white;
+    height: 120px;
+    width: 150px;
+     border-radius: 20px; 
+      padding: 20px;  
+}
+.s10{
+background-color: blueviolet;
+height: 120px;
+    width: 150px;
+     border-radius: 20px; 
+      padding: 20px;  
+      background-color: #0C2C55;
+    color: white;
+    list-style-position: inside;
+}
+
+.s11{
+   height: 120px;
+    width: 150px;
+    background-color: brown;
+     border-radius: 20px;  
+      padding: 20px; 
+      background-color: #0C2C55;
+    color: white;
+    
+}
+
+
+.part1{
+    display: flex;
+    flex-direction: row;
+    grid-row:1/2;
+    gap: 20px;
+}
+.part2{
+     display: flex;
+    flex-direction: row;
+    grid-row:2/3;
+     gap: 50px;
+
+   
+}
+.part3{
+    grid-row: 3/4;
+    display: flex;
+    gap: 50px;
+  
+  
+   
+}
+.footer{
+    grid-column: 1/2;
+    grid-row: 3/4;
+      background-color: #0C2C55;
+    color: white;
+    justify-items: center;
+    padding: 20px;
+    height: 60px;
+     border-radius: 20px;  
+}
+
+    </style>
+</head>
+<body>
+<div class="main1">
+    <div class="s1">
+        <h2>Serenity</h2>
+        <input type="text" placeholder="Search" class="search">
+        <img src= "https://cdn3.pixelcut.app/pixa_cms/media/11575900-a87b-4ad3-bf33-309e11f52406_selling_point_1_880bb5c8.webp" class="imagees">
+    </div>
+    <div class="main2">
+    <div class="s2">
+        <ul class="list">
+            <h2>Menu</h2>
+            <li>Home</li>
+            <li>Discover</li>
+            <li>Gallery</li>
+            <li>Music</li>
+            <li>Tasks</li>
+            <li>Profile</li>
+            <li>Setting</li>
+        </ul>
+          </div>
+          
+        <main class="main3">
+            <div class="part1">
+            <div class="s3">
+                <h1>Good Evening</h1>
+                <p>Relax Beathe.Create somthing Amazing</p>
+                <input type="text" placeholder="Explore" class="button1">
+            </div>
+            <div class="box1">
+            <div class="s4">
+                <h3>Weather</h3>
+                <h3>21 &deg; C</h3>
+               <p> Cloudy</p>
+            </div>
+           
+            <div class="s5">
+                <h2>Today's Progress</h2>
+                <ul>
+                    <li>Completed:8</li>
+                    <li>Pending:2</li>
+                    <li>Focus:5h</li>
+                </ul>
+                </div>
+            
+            </div>
+            </div>
+            <div class="part2">
+            <div class="s6">
+                <p>"Peace begins where explecation end."</p>
+           </div>
+            <div class="s7">
+                <img src="https://images.unsplash.com/photo-1601134467661-3d775b999c8b?q=80&w=1075&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"  height="110px" width="120px" class="image">
+           <img src="https://images.unsplash.com/photo-1588834595592-b2079ce99562?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" height="110px" width="120px" class="image">
+           <img src="https://media.istockphoto.com/id/462005199/photo/stones-in-water.jpg?s=612x612&w=is&k=20&c=p-ajakgw9QBXbUAwm5kIRuBG4Ocs62Z0hROnF9Ka1G4="  height="110px" width="120px" class="image">
+           <img src="https://media.istockphoto.com/id/461914931/photo/the-wheel.jpg?s=612x612&w=is&k=20&c=56ed_oOdU3V_RnY7ZvEagioUdT_jQ1kcEv230bHRexA="  height="110px" width="120px" class="image">
+           <img src="https://media.istockphoto.com/id/461890333/photo/swamp-sunset.jpg?s=612x612&w=is&k=20&c=L9jenbtsDN1K1nJ9exYPU4SdURv-8TS8Cnhs8mDEoJ8="  height="110px" width="120px" class="image">
+           <img src="https://plus.unsplash.com/premium_photo-1666717576644-5701d3406840?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"  height="110px" width="120px" class="image">
+            </div>
+            
+            </div>
+            <div class="part3">
+            <div class="s9">
+                <h3>Now Playing</h3>
+                <p>Midnight Waves</p>
+             </div>
+            <div class="s10">
+                <h3> Tasks</h3>
+                <ul>
+                    <li>Reading</li>
+                    <li>CSS grid</li>
+                    <li>Joumal</li>
+                </ul>
+            </div>
+            <div class="s11">
+                <img src="https://as1.ftcdn.net/v2/jpg/09/37/60/02/1000_F_937600227_RlGrfMocC7StqnaR1CZPb4Bs2xjKfy4c.webp" height="30" width="30" >
+                <h3>Alex doe</h3>
+                <p>UI Designer</p>
+            </div>
+           
+            </div>
+        </main>
+        </div>
+     <div class="footer">
+        <p>Designed by your Name.Html @CSS Gride Assignemnet</p>
+     </div>
+    
+</div>
+</body>
+</html>

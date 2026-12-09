@@ -1,0 +1,189 @@
+#top2{
+    background-color: #C08552;
+    color: aliceblue;
+    
+}
+nav{
+    font-size: xx-large;
+    color: white;
+}
+#top1{
+    background-image: url(https://i.pinimg.com/736x/2b/5f/43/2b5f43b39083af8dffc4b6f0dcebc4c8.jpg);
+    height: 600px;
+    width: 1500px;
+    background-size: cover;
+    color:#E1DCC9;
+    font-size: x-large;
+    
+}
+#pp{
+    color: white;
+}
+#top3{
+    border-left: 2px solid black;
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+    
+}
+
+#top4{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: whitesmoke;
+}
+body{
+    background-color: #1F150C;
+}
+#top5{
+    width: 350px;
+    height: 500px;
+    background-image: url(https://i.pinimg.com/736x/a0/fb/85/a0fb85f5076bed567c45a9a7615aafee.jpg) ;
+    background-size: cover;
+}
+#top7{
+     width: 350px;
+    height: 500px;
+    background-image: url(https://i.pinimg.com/736x/fe/fc/ba/fefcba5f4930ba341ac89f90197fe3c2.jpg);
+}
+#top8{
+    background-image: url(https://i.pinimg.com/736x/49/5c/53/495c535e239ba3179aeed6be4856d2fd.jpg);
+    width: 600px;
+    height: 500px;
+    text-align: left;
+    font-size: large;
+}
+#top6{
+    color:#E1DCC9;
+}
+#top9{
+    
+    color: #C9B59C;
+    text-align: left;
+    font-size: large;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-transform: capitalize;
+    border: 3px double #622B14;
+    
+    
+}
+#top10{
+    font-size: 22px;
+    line-height: 50px;
+    text-transform: capitalize;
+}
+
+
+#top12{
+    text-transform: capitalize;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+.top16{
+    text-align: center;
+    
+
+}
+#top18{
+    background-color: #995F2F;
+    color:#C9B59C ;
+    text-align: center;
+    
+}
+#top19{
+    background-image: url(https://i.pinimg.com/736x/aa/fb/54/aafb541b9602b44676e105f00720f09e.jpg);
+    height: 450px;
+    width: 450px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: 3px double brown;
+    border-left: #622B14;
+
+}
+#top20{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: x-large;
+    color: #C9B59C;
+    text-align: left;
+    line-height: 1.5;
+    border: 3px double brown;
+
+    
+}
+#top21{
+    font-size: x-large;
+    background-image: url(https://i.pinimg.com/736x/c7/00/c6/c700c6e4a342e9c472921dd6b31f35a3.jpg);
+    background-size: contain;
+    color: #C9B59C;
+   
+}
+.top23{
+    text-align: center;
+    color: #C08552;
+}
+#top24{
+    background-image: url(https://i.pinimg.com/736x/5c/90/09/5c9009ac652d53a1bacd79f9dd15f6ab.jpgzs);
+
+}
+.push1{
+    font-family: 'Times New Roman', Times, serif;
+    color: antiquewhite;
+    line-height: 1.7;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: large;
+    text-indent: 30px;
+    border: 5px solid wheat;
+    
+}
+#top25{
+     font-size: x-large;
+    text-indent: 30px;
+    color: azure;
+    text-align: center;
+}
+.push2{
+    text-align: center;
+   
+}
+#top26{
+    background-color: #622B14;
+    
+    width: 750px;
+    height: 500px;
+    text-align: left;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 30px;
+    
+}
+#top27{
+   
+   
+    background-size: cover;
+    background-position-x: right;
+     border-radius: 20px;
+}
+#top31{
+    background-color: #A77F60;
+    width: 750px;
+    height: 500px;
+    border-radius: 20px;
+
+}
+#PUSH4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:xx-large;
+    text-align: left;
+    color: #E4D6A9;
+
+}
+#PUSH5{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:large;
+    color: #E4D6A9;
+    
+
+}
+#top32{
+    font-size: x-large;
+    background-position-x: right;
+}
